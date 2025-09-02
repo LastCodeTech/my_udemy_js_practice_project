@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Lyrics of the song 99 bottles of beers</h2>
+    <div id="lyrics_start"><h4><b id='bottles_before'></b> bottles of beer on the well,<br />Take one down and pass it around , <b id="bottles_after"></b> bottles of beer on the wall </h4></div>
+     <div id="lyrics_end"><h4>No more bottles of beer on the wall , No more bottles of beer<br />Go to the store and buy some more , 99 bottles of beer on the wall</h4></div>
+</body>
+<script>
+    let bottles_after=document.getElementById('bottles_after');
+     let bottles_before=document.getElementById('bottles_after');
+      let lyrics_start=document.getElementById('lyrics_start');
+       let lyrics_end=document.getElementById('lyrics_end');
+  function lyrics(){
+    bottles_before=99;
+    bottles_after=98;
+   let  new_bottles_before=bottles_before-1;
+    new_bottles_before--;
+  let  new_bottles_after=bottles_after-1;
+  new_bottles_after--;
+  'bottles_after'.textContent=new_bottles_after;
+  'bottles_before'.textContent=new_bottles_before;
+    
+
+  }
+  lyrics();
+</script>
+</html>
